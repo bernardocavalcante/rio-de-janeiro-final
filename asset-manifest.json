@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/rio-de-janeiro-final/static/css/main.81382fb6.css",
+    "main.js": "/rio-de-janeiro-final/static/js/main.23a3296d.js",
+    "index.html": "/rio-de-janeiro-final/index.html",
+    "main.81382fb6.css.map": "/rio-de-janeiro-final/static/css/main.81382fb6.css.map",
+    "main.23a3296d.js.map": "/rio-de-janeiro-final/static/js/main.23a3296d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81382fb6.css",
+    "static/js/main.23a3296d.js"
+  ]
+}
